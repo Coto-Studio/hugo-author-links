@@ -4,10 +4,54 @@
     {{ partial "head.html" . }}
 </head>
 <body>
+    <!-- Email Icon -->
+    <div class="email-icon" onclick="openSignupModal()">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+        </svg>
+    </div>
+
+    <!-- Ghost Signup Modal -->
+    <div id="signupModal" class="signup-modal">
+        <div class="signup-modal-content">
+            <button class="signup-close" onclick="closeSignupModal()">&times;</button>
+            <div style="min-height: 58px;max-width: 440px;margin: 0 auto;width: 100%">
+                <script src="https://cdn.jsdelivr.net/ghost/signup-form@~0.3/umd/signup-form.min.js" data-label-1="LinkTree" data-button-color="#85A6DE" data-button-text-color="#FFFFFF" data-site="https://nelsonroberto.com/" data-locale="en" async></script>
+            </div>
+        </div>
+    </div>
+
     {{ partial "header.html" . }}
     <main>
         {{ block "main" . }}{{ end }}
     </main>
     {{ partial "footer.html" . }}
+
+    <script>
+        function openSignupModal() {
+            document.getElementById('signupModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeSignupModal() {
+            document.getElementById('signupModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            const modal = document.getElementById('signupModal');
+            if (event.target == modal) {
+                closeSignupModal();
+            }
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeSignupModal();
+            }
+        });
+    </script>
 </body>
 </html>
