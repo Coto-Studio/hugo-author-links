@@ -15,7 +15,11 @@
     <div id="signupModal" class="signup-modal">
         <div class="signup-modal-content">
             <button class="signup-close" onclick="closeSignupModal()">&times;</button>
-            <div style="min-height: 58px;max-width: 440px;margin: 0 auto;width: 100%">
+            <div class="signup-header">
+                <h2>{{ .Site.Params.newsletter.header }}</h2>
+                <p>{{ .Site.Params.newsletter.description }}</p>
+            </div>
+            <div class="signup-form-container">
                 <script src="https://cdn.jsdelivr.net/ghost/signup-form@~0.3/umd/signup-form.min.js" data-label-1="LinkTree" data-button-color="#85A6DE" data-button-text-color="#FFFFFF" data-site="https://nelsonroberto.com/" data-locale="en" async></script>
             </div>
         </div>

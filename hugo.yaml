@@ -11,3 +11,6 @@ params:
     youtube: 'https://www.youtube.com/@Nelson-Roberto'
   analytics:
     plausible: ''
+  newsletter:
+    header: 'Subscribe to my newsletter'
+    description: 'I write a monthly newsletter, where I share original content and updates about my book and film.'
