@@ -1,0 +1,24 @@
+links:
+  - title: "Waking From Innocent Dreams"
+    description: "My auto-fiction novel about being one of El Salvador's disappeared children"
+    url: "https://wakingfrominnocentdreams.com/"
+    thumbnail: "https://static.nelsonroberto.com/2024/08/author_update_img@0.5x.jpg"
+    category: "book"
+    
+  - title: "Identifying Nelson/Buscando a Roberto"
+    description: "Documentary film about El Salvador's disappeared children"
+    url: "https://www.identifyingnelson.com/"
+    thumbnail: "https://static.nelsonroberto.com/2024/08/Meeting-the-president.jpg"
+    category: "film"
+    
+  - title: "Newsletter"
+    description: "Subscribe to my newsletter for updates"
+    url: "https://nelsonroberto.com/newsletter/"
+    thumbnail: "https://static.nelsonroberto.com/2024/08/Screenshot-2017-08-17-14.21.34.png"
+    category: "newsletter"
+    
+  - title: "About Me"
+    description: "Learn more about my story and work"
+    url: "https://nelsonroberto.com/about/"
+    thumbnail: "https://static.nelsonroberto.com/2024/08/profile_square.jpg"
+    category: "about"

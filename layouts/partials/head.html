@@ -1,0 +1,13 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Site.Params.description }}">
+<meta property="og:title" content="{{ .Site.Title }}">
+<meta property="og:description" content="{{ .Site.Params.description }}">
+<meta property="og:image" content="{{ .Site.Params.profileImage }}">
+<meta property="og:url" content="{{ .Site.BaseURL }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+{{ if .Site.Params.analytics.plausible }}
+<script defer data-domain="{{ .Site.Params.analytics.plausible }}" src="https://plausible.io/js/plausible.js"></script>
+{{ end }}

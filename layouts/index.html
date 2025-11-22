@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="container">
+    <div class="bio">
+        {{ .Content }}
+    </div>
+    <div class="links-grid">
+        {{ range .Site.Data.links.links }}
+            {{ partial "link-card.html" . }}
+        {{ end }}
+    </div>
+</div>
+{{ end }}

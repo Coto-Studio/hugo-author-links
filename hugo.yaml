@@ -1,0 +1,13 @@
+baseURL: 'https://links.ndrc.co'
+languageCode: 'en-us'
+title: 'Nelson/Roberto - Links'
+params:
+  author: 'Nelson🇺🇸/Roberto🇸🇻'
+  description: 'Author, Filmmaker, Developer - Links to my work'
+  profileImage: 'https://static.nelsonroberto.com/2024/08/profile_square.jpg'
+  social:
+    instagram: 'https://www.instagram.com/dewittn19/'
+    github: 'https://github.com/yourusername'
+    youtube: 'https://www.youtube.com/@Nelson-Roberto'
+  analytics:
+    plausible: ''
