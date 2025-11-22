@@ -3,6 +3,9 @@
     <div class="bio">
         {{ .Content }}
     </div>
+    <div class="social-links-top">
+        {{ partial "social-links.html" . }}
+    </div>
     <div class="links-grid">
         {{ range .Site.Data.links.links }}
             {{ partial "link-card.html" . }}
