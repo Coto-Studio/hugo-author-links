@@ -1,0 +1,28 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Coto-Studio/workflows/.github/workflows/bun-check-v1.yml@main
+
+  build:
+    needs: check
+    uses: Coto-Studio/workflows/.github/workflows/docker-build-image-v6.yml@main
+    secrets:
+      OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+
+  deploy:
+    needs: build
+    uses: Coto-Studio/workflows/.github/workflows/docker-stack-deploy-v5.yml@main
+    secrets:
+      OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}

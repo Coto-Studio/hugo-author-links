@@ -1,0 +1,10 @@
+.hugo_build.lock
+.git*
+.DS_Store
+.claude
+.dockerignore
+Dockerfile
+node_modules/
+public/
+resources/
+tests/
