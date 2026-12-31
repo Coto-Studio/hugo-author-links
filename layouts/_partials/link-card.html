@@ -1,0 +1,5 @@
+{{ if .opensSignup }}
+<button type="button" class="card" commandfor="signup" command="show-modal">{{ partial "card-body.html" . }}</button>
+{{ else }}
+<a class="card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ partial "card-body.html" . }}</a>
+{{ end }}

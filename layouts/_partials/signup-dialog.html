@@ -1,0 +1,13 @@
+{{ with site.Params.newsletter }}
+<dialog id="signup" class="signup" closedby="any" aria-labelledby="signup-title">
+  <div class="signup-paper">
+    <button type="button" class="signup-close" commandfor="signup" command="close" aria-label="Close">{{ partial "icon.html" "close" }}</button>
+    <h2 id="signup-title">{{ .header }}</h2>
+    <p>{{ .description }}</p>
+    <div class="signup-form">
+      <script src="https://cdn.jsdelivr.net/ghost/signup-form@~0.3/umd/signup-form.min.js" data-label-1="{{ .label }}" data-button-color="#85A6DE" data-button-text-color="#293344" data-site="{{ .site }}" data-locale="en" async></script>
+      <noscript><a href="{{ .url }}">{{ .header }}</a></noscript>
+    </div>
+  </div>
+</dialog>
+{{ end }}

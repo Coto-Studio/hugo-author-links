@@ -1,17 +1,31 @@
-baseURL: 'https://links.ndrc.co'
+baseURL: 'https://links.ndrc.co/'
 locale: 'en-us'
 title: 'Nelson/Roberto - Links'
+disableKinds: ['taxonomy', 'term', 'RSS']
 params:
   author: 'Nelson🇺🇸/Roberto🇸🇻'
+  tagline: '📖 Author 🎥 Filmmaker 👨🏽‍💻 Developer'
   description: 'Author, Filmmaker, Developer - Links to my work'
-  profileImage: 'https://static.nelsonroberto.com/2024/08/profile_square.jpg'
+  profileImage: 'images/profile.jpg'
   social:
-    instagram: 'https://www.instagram.com/dewittn19/'
-    github: 'https://github.com/yourusername'
-    youtube: 'https://www.youtube.com/@Nelson-Roberto'
+    - name: 'Instagram'
+      icon: 'instagram'
+      url: 'https://www.instagram.com/dewittn19/'
+    - name: 'YouTube'
+      icon: 'youtube'
+      url: 'https://www.youtube.com/@Nelson-Roberto'
+    - name: 'GitHub'
+      icon: 'github'
+      url: 'https://github.com/dewittn'
+    - name: 'LinkedIn'
+      icon: 'linkedin'
+      url: 'https://www.linkedin.com/in/dewittn/'
   analytics:
-    plausible: ''
+    domain: 'links.ndrc.co'
+    script: 'https://stats.coto.studio/js/script.file-downloads.outbound-links.js'
   newsletter:
     header: 'Subscribe to my newsletter'
     description: 'I write a monthly newsletter, where I share original content and updates about my book and film.'
-disableKinds: ['taxonomy', 'term', 'RSS']
+    url: 'https://nelsonroberto.com/newsletter/'
+    site: 'https://nelsonroberto.com/'
+    label: 'LinkTree'

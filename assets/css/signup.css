@@ -1,0 +1,85 @@
+.signup-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.25);
+  color: var(--on-blue);
+  cursor: pointer;
+}
+
+.signup-button:hover,
+.signup-close:hover {
+  background: var(--on-blue);
+  color: var(--print);
+}
+
+.signup {
+  width: min(28rem, 100% - 2rem);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--corner);
+  background-color: var(--paper);
+  box-shadow: var(--shadow-lifted);
+  color: var(--ink);
+}
+
+.signup::backdrop {
+  background: rgb(14 23 38 / 0.6);
+}
+
+.signup-paper {
+  position: relative;
+  padding: 3rem 2rem 2rem;
+  text-align: center;
+}
+
+.signup h2 {
+  font-size: 1.5rem;
+}
+
+.signup p {
+  margin-top: 0.75rem;
+}
+
+.signup-form {
+  color-scheme: light;
+  min-height: 3.625rem;
+  margin-top: 1.5rem;
+}
+
+.signup-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: var(--corner);
+  background: transparent;
+  cursor: pointer;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+@media (min-width: 48rem) {
+  .signup-button {
+    position: fixed;
+    top: auto;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+}

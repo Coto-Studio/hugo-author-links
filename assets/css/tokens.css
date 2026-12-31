@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light dark;
+
+  --desk: light-dark(#e9e6df, #0e1726);
+  --paper: light-dark(#fafaf8, #d4c4a8);
+  --paper-under: light-dark(#f0f0ee, #c1af8e);
+  --card: light-dark(#f5f3ef, #c9b99a);
+  --ink: light-dark(#2c2c2c, #3d3529);
+  --ink-soft: light-dark(#5c5c5c, #4a4035);
+  --heading: light-dark(#293344, #3d3529);
+  --rule: light-dark(#d8d4cc, rgb(0 0 0 / 0.12));
+  --margin-rule: light-dark(rgb(196 92 72 / 0.35), rgb(196 92 72 / 0.5));
+  --tape: rgb(255 236 179 / 0.8);
+  --print: #ffffff;
+  --blue: #85a6de;
+  --on-blue: #293344;
+  --focus: light-dark(#293344, #3d3529);
+
+  --font-heading: "Special Elite", "Courier New", monospace;
+  --font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --line: 2rem;
+  --corner: 2px;
+  --shadow-paper: 0 2px 8px rgb(0 0 0 / 0.08), 0 4px 20px rgb(0 0 0 / 0.06);
+  --shadow-lifted: 0 4px 12px rgb(0 0 0 / 0.12), 0 8px 28px rgb(0 0 0 / 0.1);
+}

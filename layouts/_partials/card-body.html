@@ -1,0 +1,8 @@
+<span class="card-picture">
+  {{ with .image }}{{ partial "square-image.html" (dict "image" . "size" 80 "alt" "") }}{{ end }}
+  {{ with .icon }}{{ partial "icon.html" . }}{{ end }}
+</span>
+<span class="card-text">
+  <span class="card-title">{{ .title }}</span>
+  <span class="card-description">{{ .description }}</span>
+</span>

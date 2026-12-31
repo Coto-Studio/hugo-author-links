@@ -1,0 +1,5 @@
+{{- $source := resources.Get .image -}}
+{{- $small := $source.Fill (printf "%dx%d webp" .size .size) -}}
+{{- $double := mul .size 2 -}}
+{{- $large := $source.Fill (printf "%dx%d webp" $double $double) -}}
+<img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 1x, {{ $large.RelPermalink }} 2x" width="{{ .size }}" height="{{ .size }}" alt="{{ .alt }}">

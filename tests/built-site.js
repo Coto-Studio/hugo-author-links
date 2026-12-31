@@ -14,10 +14,9 @@ const LINK_ATTRIBUTES = {
 
 export async function buildSite() {
   const root = await mkdtemp(join(tmpdir(), "hugo-author-links-"));
-  const { exitCode, stdout, stderr } = Bun.spawnSync(
-    ["hugo", "--minify", "--destination", root],
-    { cwd: PROJECT_ROOT },
-  );
+  const { exitCode, stdout, stderr } = Bun.spawnSync(["hugo", "--minify", "--destination", root], {
+    cwd: PROJECT_ROOT,
+  });
   const output = `${stdout}${stderr}`;
   if (exitCode !== 0) {
     await rm(root, { recursive: true });

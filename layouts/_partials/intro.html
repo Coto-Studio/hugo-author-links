@@ -1,0 +1,15 @@
+<header class="intro">
+  <div class="photo">
+    {{ partial "square-image.html" (dict "image" site.Params.profileImage "size" 240 "alt" "Portrait of Nelson/Roberto") }}
+  </div>
+  <div class="intro-text">
+    <h1 class="name">{{ site.Params.author }}</h1>
+    <p class="tagline">{{ site.Params.tagline }}</p>
+    <div class="bio">{{ .Content }}</div>
+    <ul class="social">
+      {{ range site.Params.social }}
+      <li><a href="{{ .url }}" target="_blank" rel="me noopener noreferrer" aria-label="{{ .name }}">{{ partial "icon.html" .icon }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</header>

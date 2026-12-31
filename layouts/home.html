@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="sheet">
+  {{ partial "intro.html" . }}
+  <main>
+    <ul class="links">
+      {{ range hugo.Data.links.links }}
+      <li>{{ partial "link-card.html" . }}</li>
+      {{ end }}
+    </ul>
+  </main>
+</div>
+<button type="button" class="signup-button" commandfor="signup" command="show-modal" aria-label="{{ site.Params.newsletter.header }}">
+  {{ partial "icon.html" "mail" }}
+</button>
+{{ partial "signup-dialog.html" . }}
+{{ end }}
