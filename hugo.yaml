@@ -1,5 +1,5 @@
 baseURL: 'https://links.ndrc.co'
-languageCode: 'en-us'
+locale: 'en-us'
 title: 'Nelson/Roberto - Links'
 params:
   author: 'Nelson🇺🇸/Roberto🇸🇻'
@@ -14,3 +14,4 @@ params:
   newsletter:
     header: 'Subscribe to my newsletter'
     description: 'I write a monthly newsletter, where I share original content and updates about my book and film.'
+disableKinds: ['taxonomy', 'term', 'RSS']
