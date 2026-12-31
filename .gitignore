@@ -1,1 +1,10 @@
-/public
+.DS_Store
+public/
+resources/
+.hugo_build.lock
+/docker-stack-op.yaml
+node_modules/
+.env
+.playwright-cli/
+
+.claude/settings.local.json

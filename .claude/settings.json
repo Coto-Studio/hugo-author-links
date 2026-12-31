@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": ["Bash(hugo *)", "Bash(bun run *)"]
+  },
+  "hooks": {
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [{ "type": "command", "command": "pkill -f 'hugo server' 2>/dev/null || true" }]
+      }
+    ]
+  }
+}

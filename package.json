@@ -1,0 +1,14 @@
+{
+  "name": "hugo-author-links",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "lint": "bun lint --no-script",
+    "test": "bun test --timeout 30000",
+    "check": "bun run lint && bun run test"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
